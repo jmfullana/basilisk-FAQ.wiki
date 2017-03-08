@@ -5,7 +5,6 @@ Welcome to the basilisk-FAQ wiki!
 Helping you and myself
 
 # Table of Contents
-[A](#A) [B] (#B) [C](#C)
 
 #A <a name="#A"></a>
 ## Adaptivity 
