@@ -7,7 +7,7 @@ Helping you and myself
 # Table of Contents
 [A](#A) [B] (#B) [C](#C)
 
-# A
+## A
 ## Adaptivity 
 
 Basilisk uses quadtrees to allow efficient adaptive grid refinement. The first thing we need to do is to remove the line setting the grid to Cartesian i.e.
