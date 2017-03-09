@@ -2,7 +2,7 @@
 
 Helping you and myself
 
-
+[FAQ updated](https://github.com/jmfullana/basilisk-FAQ/blob/master/FAQ.page)
 
 # A
 ## Adaptivity 
