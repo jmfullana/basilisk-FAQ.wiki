@@ -2,6 +2,8 @@
 
 Helping you and myself
 
+
+
 # A
 ## Adaptivity 
 
